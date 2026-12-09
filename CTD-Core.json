@@ -1,8 +1,13 @@
 {
 	"homepage": "https://www.curseforge.com/minecraft/mc-mods/ctd-core",
 	"homepage2": "https://modrinth.com/mod/ctd-core",
+	"26.4":
+	{
+		"26.4-2.9.7": "Updated to MC 26.4"
+	},
 	"26.3":
 	{
+		"26.3-2.9.7": "Updated neoforge",
 		"26.3-2.9.6b": "Nu logo",
 		"26.3-2.9.6": "Updated to MC 26.3"
 	},
@@ -297,8 +302,10 @@
 	},
 	"promos": 
 	{
-		"26.3-latest": "26.3-2.9.6b",
-		"26.3-recommended": "26.3-2.9.6b",
+		"26.4-latest": "26.4-2.9.7",
+		"26.4-recommended": "26.4-2.9.7",
+		"26.3-latest": "26.3-2.9.7",
+		"26.3-recommended": "26.3-2.9.7",
 		"26.2-latest": "26.2-2.9.6b",
 		"26.2-recommended": "26.2-2.9.6b",
 		"26.1.2-latest": "26.1.2-2.9.6",
