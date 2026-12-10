@@ -3,6 +3,11 @@
 	"homepage2": "https://modrinth.com/mod/mo-glowstone-lamps",
 	"26.3":
 	{
+		"26.4-1.7.4b": "Updated to 26.4"
+	},
+	"26.3":
+	{
+		"26.3-1.7.4b": "Neoforge update",
 		"26.3-1.7.4": "Updated to 26.3"
 	},
 	"26.2":
@@ -113,8 +118,10 @@
 	},
 	"promos": 
 	{
-		"26.3-latest": "26.3-1.7.4",
-		"26.3-recommended": "26.3-1.7.4",
+		"26.4-latest": "26.4-1.7.4b",
+		"26.4-recommended": "26.4-1.7.4b",
+		"26.3-latest": "26.3-1.7.4b",
+		"26.3-recommended": "26.3-1.7.4b",
 		"26.2-latest": "26.2-1.7.4b",
 		"26.2-recommended": "26.2-1.7.4b",
 		"26.1.2-latest": "26.1.2-1.7.4",
