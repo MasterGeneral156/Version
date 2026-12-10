@@ -1,8 +1,13 @@
 {
 	"homepage": "https://www.curseforge.com/minecraft/mc-mods/mo-glowstone",
 	"homepage2": "https://modrinth.com/mod/mo-glowstone",
+	"26.4":
+	{
+		"26.4-2.8.2b": "Updated to MC 26.4"
+	},
 	"26.3":
 	{
+		"26.3-2.8.2b": "Updated neoforge",
 		"26.3-2.8.2": "Updated to MC 26.3"
 	},
 	"26.2":
@@ -279,8 +284,10 @@
 	},
 	"promos": 
 	{
-		"26.3-latest": "26.3-2.8.2",
-		"26.3-recommended": "26.3-2.8.2",
+		"26.4-latest": "26.4-2.8.2b",
+		"26.4-recommended": "26.4-2.8.2b",
+		"26.3-latest": "26.3-2.8.2b",
+		"26.3-recommended": "26.3-2.8.2b",
 		"26.2-latest": "26.2-2.8.2b",
 		"26.2-recommended": "26.2-2.8.2b",
 		"26.1.2-latest": "26.1.2-2.8.2b",
